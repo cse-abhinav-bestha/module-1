@@ -1,0 +1,93 @@
+// write a java program to design and develop the java applciation to acheive the bussiness logoiv implemetation of as follows
+// 1. number verifier system
+// 2. Character verifier system
+
+Write a java program to display all the digits from the given integer type number
+
+//Write a java program to design and develop a java application to acheive the bussiness login implementation of as follows
+1. AutoBioGraphicalNumber  Digit SUm = Digit Count
+2. SpyNumber Digit Sum = Digit Product
+3. BeautifulNumber Even Digit coutn = Odd Digit Count
+4. SuperNumber Even Digit Sum = Odd Digit Sum
+
+write a java program to design and develop the java application to acheive the bussiness logic implementaion of as follows
+
+1. NumberdisplayerSystem
+2. CharacterDisplayerSystem
+
+write a java program to design and develop the java application to acheive the bussiness logic implementaion of as follows
+1. BasicCalculator
+
+
+write a java program to display the devices or factors for the given integer type number
+
+---> write a java program to check where a number is Deficient perfect abundant
+
+---> write a java program to check where a number is SpecialNumber
+
+==>  write a java program to check where a number is HarshadNumber
+
+==>  write a java program to check where a number is NeonNumber
+
+===> write a java program to check where a number is PrimeorComposite
+
+===> Factorial of given number
+
+===> write a java program to check where a number is ArmstrongNumber
+
+===> write a java program to check where a number is StrongNumber
+
+===> Write a java program to check whether the given number is palindrome or not
+
+===> Write a java programot check whether the given number is palindrome prime or palindrome composite.
+
+===> write a java program to check whether the given number is ramanujan number.
+
+===> Write a java program to create a class by the name employee and declare the following varibales and methods:
+1, ID
+2, Name
+3, mailID
+4, Contact Number
+5, Adhaar Number
+6, PAN Number
+7, DOB
+8, Age 
+9, Gender
+10, Marital Status
+11, Company
+12, Branch
+13, Department
+14, Reporting Manager
+15, Designation
+16, Salary
+17, Role
+18, Incentive
+19, UAN
+20, Year of Experience
+21, City
+22, State
+23, Country
+
+===> Methods
+1. DisplayEmployDetails()
+2. Entry()
+3. Login()
+4. Task
+5. Update
+6. Meeting
+7. Reverse KT
+8. Long Break
+9. Short Break
+10. Logout
+11. Exit
+
+===> Write a java program to create a class by the name java application and create four employee class type objects. THen initialize all the variables and call all the methods. 
+
+
+===> write a java program to design and develop and to achieve the business logic implementation of CIRUD Operations.
+
+===>1. write a java program to display the multiplication table for the given integer type input.
+2. Write a java program to display the multiplication table in forward and backward series of even and odd numbers respectively for the gievn integer type inputs 
+
+
+===> write a java program to display square, cube, squareroot, cuberoot of the given integer type number.
